@@ -1,11 +1,11 @@
 ---
 name: Stefan Tomov
 role: Research Intern
-status: current
+status: alumni
 group: Intern
-photo: ../../assets/images/people/stefan-tomov.jpg
-affiliation: University of Cambridge
-order: 21
+photo: ../../../assets/images/people/stefan-tomov.jpg
+affiliation: Research intern, Cambridge
+order: 100
 links: []
 ---
 

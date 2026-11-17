@@ -1,11 +1,11 @@
 ---
 name: Weijie Zhang
 role: MPhil AMET Student
-status: current
+status: alumni
 group: AMET students
-photo: ../../assets/images/people/weijie-zhang.jpeg
-affiliation: University of Cambridge
-order: 9
+photo: ../../../assets/images/people/weijie-zhang.jpeg
+affiliation: MPhil AMET, Cambridge
+order: 95
 links: []
 ---
 

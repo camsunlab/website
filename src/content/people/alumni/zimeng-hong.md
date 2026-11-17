@@ -1,11 +1,11 @@
 ---
 name: Zimeng Hong
 role: MPhil AMET Student
-status: current
+status: alumni
 group: AMET students
-photo: ../../assets/images/people/zimeng-hong.jpg
-affiliation: University of Cambridge
-order: 10
+photo: ../../../assets/images/people/zimeng-hong.jpg
+affiliation: MPhil AMET, Cambridge
+order: 96
 links: []
 ---
 

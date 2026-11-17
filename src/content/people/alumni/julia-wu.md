@@ -1,13 +1,11 @@
 ---
 name: Julia Wu
 role: Summer Research Student
-status: current
+status: alumni
 group: Research Student
-photo: ../../assets/images/people/julia-wu.jpg
-affiliation: 
-    - Co-supervised by Prof Manish Chhowalla
-    - University of Cambridge (Department of Computer Science and Technology)
-order: 21
+photo: ../../../assets/images/people/julia-wu.jpg
+affiliation: Summer student, Cambridge
+order: 99
 links: []
 ---
 

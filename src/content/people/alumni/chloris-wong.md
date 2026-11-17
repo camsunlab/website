@@ -1,13 +1,11 @@
 ---
 name: Chloris Wong
 role: Summer Research Student
-status: current
+status: alumni
 group: Research Student
-photo: ../../assets/images/people/chloris-wong.jpg
-affiliation:
-    - Co-supervised by Prof Manish Chhowalla
-    - University of Cambridge (Department of Engineering)
-order: 21
+photo: ../../../assets/images/people/chloris-wong.jpg
+affiliation: Summer student, Cambridge
+order: 97
 links: []
 ---
 
