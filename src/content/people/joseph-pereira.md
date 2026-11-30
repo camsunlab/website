@@ -5,7 +5,7 @@ status: current
 group: PhD Students
 photo: ../../assets/images/people/joseph-pereira.jpg
 affiliation:
-  - Co-advised by Prof. Sam Stranks and Prof. Shijing Sun
+  - Co-advised by Prof. Shijing Sun and Prof. Sam Stranks
   - University of Cambridge
 order: 14
 links: []
